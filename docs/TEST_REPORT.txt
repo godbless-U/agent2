@@ -1,0 +1,47 @@
+test_archive_nested (test_core.Core.test_archive_nested) ... ok
+test_archive_zip_traversal (test_core.Core.test_archive_zip_traversal) ... ok
+test_backup_reopen (test_core.Core.test_backup_reopen) ... ok
+test_calc (test_core.Core.test_calc) ... ok
+test_capture (test_core.Core.test_capture) ... ok
+test_config_init (test_core.Core.test_config_init) ... ok
+test_cross_chat_memory (test_core.Core.test_cross_chat_memory) ... ok
+test_csv_output_verified (test_core.Core.test_csv_output_verified) ... ok
+test_docx_xml (test_core.Core.test_docx_xml) ... ok
+test_farsi_normalization (test_core.Core.test_farsi_normalization) ... ok
+test_incremental_hash (test_core.Core.test_incremental_hash) ... ok
+test_no_model_claim (test_core.Core.test_no_model_claim) ... ok
+test_no_model_plan_manual (test_core.Core.test_no_model_plan_manual) ... ok
+test_online_default_denied (test_core.Core.test_online_default_denied) ... ok
+test_paths (test_core.Core.test_paths) ... ok
+test_pdf_optional (test_core.Core.test_pdf_optional) ... ok
+test_plan_fails_closed (test_core.Core.test_plan_fails_closed) ... ok
+test_plan_requires_approval_and_workspace (test_core.Core.test_plan_requires_approval_and_workspace) ... ok
+test_pptx_xml (test_core.Core.test_pptx_xml) ... ok
+test_project_inventory_audit_duplicates (test_core.Core.test_project_inventory_audit_duplicates) ... ok
+test_recall_does_not_echo_request_as_evidence (test_core.Core.test_recall_does_not_echo_request_as_evidence) ... ok
+test_recursive_parent_rejected (test_core.Core.test_recursive_parent_rejected) ... ok
+test_removed_skill (test_core.Core.test_removed_skill) ... ok
+test_replace_preserves_original (test_core.Core.test_replace_preserves_original) ... ok
+test_resource_caps (test_core.Core.test_resource_caps) ... ok
+test_scope (test_core.Core.test_scope) ... ok
+test_skill_reject_shell (test_core.Core.test_skill_reject_shell) ... ok
+test_skill_template_export_import (test_core.Core.test_skill_template_export_import) ... ok
+test_tar_link_denied (test_core.Core.test_tar_link_denied) ... ok
+test_text_cap (test_core.Core.test_text_cap) ... ok
+test_unknown_format (test_core.Core.test_unknown_format) ... ok
+test_worker_real (test_core.Core.test_worker_real) ... ok
+test_xlsx_xml (test_core.Core.test_xlsx_xml) ... ok
+test_zip_bomb_ratio (test_core.Core.test_zip_bomb_ratio) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 2.222s
+
+OK
+{"ok": true, "result": "42", "telemetry": {"seconds": 1.322, "sampled_peak_rss_mib": 94.81, "samples": 7, "observed_cpu_seconds_lower_bound": 1.61, "effective_cpu_cap_percent": 10, "effective_commit_or_as_budget_mib": 512, "cap_mode": "Per-process address-space; CPU priority only", "note": "Sampled RSS may miss short-lived processes; excludes GUI and external apps."}}
+Linux/Xvfb GUI RSS MiB: 112.3
+Linux/Xvfb GUI CPU seconds in 2-second idle observation: 0.01
+Worker telemetry: {'seconds': 0.97, 'sampled_peak_rss_mib': 94.83, 'samples': 5, 'observed_cpu_seconds_lower_bound': 1.2, 'effective_cpu_cap_percent': 10, 'effective_commit_or_as_budget_mib': 1189, 'cap_mode': 'Per-process address-space; CPU priority only', 'note': 'Sampled RSS may miss short-lived processes; excludes GUI and external apps.'}
+GUI smoke passed
+
+Optional native libarchive 7z fixture (Linux, generated during development): passed, one text member indexed and searched. RAR and Windows DLL not tested.
+No Windows executable, actual GGUF, online discovery, Windows UIA or CPU hard cap tested here.

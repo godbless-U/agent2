@@ -1,0 +1,3 @@
+# Optional parsers and device statistics; core uses standard library.
+pypdf>=5,<7
+psutil>=6,<8

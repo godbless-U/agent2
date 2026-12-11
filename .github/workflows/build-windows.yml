@@ -1,0 +1,25 @@
+name: Windows build and tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-optional.txt pyinstaller
+      - run: python -m unittest discover -s tests -v
+      - run: python -m PyInstaller --noconfirm --clean --onedir --name NanoAgentEvo --collect-all pypdf --hidden-import nanoagent.gui --hidden-import nanoagent.agent --hidden-import nanoagent.resources --hidden-import nanoagent.windows --hidden-import nanoagent.archive_extra run.py
+      - name: Smoke test packaged Windows executable
+        run: .\dist\NanoAgentEvo\NanoAgentEvo.exe --self-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NanoAgentEvo-Windows
+          path: dist/NanoAgentEvo/

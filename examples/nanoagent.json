@@ -1,0 +1,13 @@
+{
+  "id": "sample-project-review",
+  "name": "Sample local project review",
+  "description": "Inspect file coverage, static Python/JSON syntax and duplicate files; export full coverage ledger.",
+  "version": "1.0.0",
+  "kind": "skill",
+  "steps": [
+    {"tool": "inventory"},
+    {"tool": "audit"},
+    {"tool": "duplicates"},
+    {"tool": "export_report"}
+  ]
+}
